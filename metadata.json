@@ -1,0 +1,5 @@
+{
+  "name": "Hausa Scribbles Wallpapers",
+  "description": "A web application to generate and download over 200 unique, funky, vectorized wallpapers inspired by Hausa patterns and motifs. Users can select different aspect ratios for various devices.",
+  "requestFramePermissions": []
+}
